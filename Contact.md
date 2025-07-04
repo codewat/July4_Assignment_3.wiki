@@ -1,6 +1,4 @@
-### 4. **Contact.md**
 
-```markdown
 # 📬 Contact
 
 Got questions, feedback, or want to help out? Reach us here:
