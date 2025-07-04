@@ -1,6 +1,6 @@
 # 📂 Navigation
 
 - 🏠 [Home](Home)
-- ℹ️ [About](About)
+- ℹ️ [Kickflip History](Kickflip history)
 - 🛹 [Kickflip](Kickflip)
 - 📬 [Contact](Contact)
