@@ -30,3 +30,42 @@
   </div>
 </body>
 </html>
+🎨 (Optional) style.css Add-on for Contact Form
+If you already have a style.css, just add this to it:
+
+css
+Copy
+Edit
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 500px;
+  margin-top: 2rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  background-color: #38a169;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #2f855a;
+}
+
+.back-link {
+  margin-top: 2rem;
+}
