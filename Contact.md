@@ -9,8 +9,8 @@ Whether you have a question, spot an error, or just landed your first flip, we�
 
 | Name | Role | How to Reach Us |
 |------|------|-----------------|
-| **Nok** | Project Maintainer | ✉️ `your.email@example.com`<br>🐙 [GitHub](https://github.com/<your‑username>) |
-| **Tita Onin** | Content & Tech Helper | ChatGPT‑assisted 💬 |
+| **Cemar** | Project Maintainer | ✉️ `cemar.watin@triosstudent.com`<br>🐙 [GitHub](https://github.com/codewat) |
+| **Tita** | Content & Tech Helper | ChatGPT‑assisted 💬 |
 
 > *Feel free to fork, star, and open issues — collaboration is welcome!*
 
