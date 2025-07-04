@@ -1,32 +1,18 @@
-# 🌿 Contact GreenThumb
-
-Have questions, feedback, or want to contribute? We'd love to hear from you!
 
 ---
 
-## How to Reach Us
+### 4. **Contact.md**
 
-- **Email:** [codewat@example.com](mailto:your.email@example.com)  
-- **GitHub Issues:** [Open an issue](https://github.com/codewat/greenthumb/issues) to report bugs or suggest features  
-- **Discussions:** Join the conversation in [GitHub Discussions](https://github.com/codewat/greenthumb/discussions)  
+```markdown
+# 📬 Contact
 
----
+Got questions, feedback, or want to help out? Reach us here:
 
-## Contact Form
-
-Unfortunately, GitHub Wikis do not support forms or scripts.  
-Please use the email or GitHub links above to get in touch!
+- **Email:** [your.email@example.com](mailto:your.email@example.com)  
+- **GitHub Issues:** [Report bugs or request features](https://github.com/your-username/ai-visionary/issues)  
+- **Discussions:** [Join community talks](https://github.com/your-username/ai-visionary/discussions)  
 
 ---
 
-## Stay Connected
-
-Follow us on social media for updates and tips:
-
-- [Twitter](https://twitter.com/codewat)  
-- [Instagram](https://instagram.com/codewat)  
-- [Facebook](https://facebook.com/codewat)  
-
----
-
-> Thank you for supporting **GreenThumb**! 🌱
+Thanks for supporting **AI Visionary**!  
+Stay connected and keep exploring AI.
