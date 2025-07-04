@@ -1,41 +1,44 @@
-🔢 Steps to Kickflip
-Stance
 
-Front foot: Slightly angled across the board, just behind the front bolts.
+## 🔢 Steps to Kickflip
 
-Back foot: On the tail, like an ollie.
+1. **Stance**  
+   - Front foot: Slightly angled across the board, just behind the front bolts.  
+   - Back foot: On the tail, like an ollie.
 
-Pop and Slide
+2. **Pop and Slide**  
+   - Pop the tail with your back foot.  
+   - Slide your front foot up and out — flicking off the corner of the nose.
 
-Pop the tail with your back foot.
+3. **Flip**  
+   - The board should start spinning underneath you.  
+   - Keep your shoulders square and eyes on the board.
 
-Slide your front foot up and out — flicking off the corner of the nose.
+4. **Catch & Land**  
+   - As the board completes the flip, use your front foot to stop it mid-air.  
+   - Land with both feet over the bolts. Bend your knees to absorb impact.
 
-Flip
+---
 
-The board should start spinning underneath you.
+## 🧩 Tips
 
-Keep your shoulders square and eyes on the board.
+- Practice flicking your front foot off the corner, not straight up.  
+- Try on grass or carpet to get used to the motion.  
+- Record yourself to analyze your foot placement and flick.
 
-Catch & Land
+---
 
-As the board completes the flip, use your front foot to stop it mid-air.
+## ❌ Common Mistakes
 
-Land with both feet over the bolts. Bend your knees to absorb impact.
+- Board flips too fast/too slow → Adjust your flick.  
+- Landing one foot → Commit fully and stay centered.  
+- No flip → You’re probably not flicking outward enough.
 
-🧩 Tips
-Practice flicking your front foot off the corner, not straight up.
+---
 
-Try on grass or carpet to get used to the motion.
+## 🎬 Video Tutorial
 
-Record yourself to analyze your foot placement and flick.
+[![Watch on YouTube](https://img.youtube.com/vi/Cz1sBzI1Gtg/0.jpg)](https://www.youtube.com/watch?v=Cz1sBzI1Gtg)
 
-🔁 Common Mistakes
-❌ Board flips too fast/too slow → Adjust your flick.
+---
 
-❌ Landing one foot → Commit fully and stay centered.
-
-❌ No flip → You’re probably not flicking outward enough.
-
-🎬 Video Tutorial
-You can embed or link to a video like this:
+*Happy skating!* 🛹🔥
