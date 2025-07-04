@@ -1,43 +1,42 @@
-# 🤝 Contributing
-All contributions are welcome!
+# 🤝 How to Contribute
 
-To contribute:
-Fork this repository
+We welcome contributions from everyone!
 
+### Steps to Contribute
+
+1. **Fork** the repository  
+2. **Clone** your fork locally:  
+   ```bash
+   git clone https://github.com/your-username/ai-visionary.git
 Create a new branch:
 
 bash
 Copy
 Edit
-git checkout -b feature/add-plant-tags
-Make your changes
-
-Commit and push:
+git checkout -b feature/your-feature-name
+Make your changes and commit:
 
 bash
 Copy
 Edit
-git commit -m "Added plant tag support"
-git push origin feature/add-plant-tags
-Open a Pull Request
+git commit -m "Add feature: description"
+Push your branch:
 
-📌 Please follow the code style and leave comments when needed!
+bash
+Copy
+Edit
+git push origin feature/your-feature-name
+Open a Pull Request on GitHub
 
-## 🙌 Credits
-This project wouldn’t be possible without:
+Contribution Guidelines
+Write clean, readable code
 
-[@your-username](https://github.com/your-username) — Project Creator
+Keep pull requests focused and small
 
-Unsplash API — Plant images
+Document your code well
 
-[React](https://reactjs.org/) — Frontend Framework
+Respect project code style
 
-[Tailwind CSS](https://tailwindcss.com/) — UI Styling
+Be respectful and constructive
 
-Special thanks to all plant lovers who tested early versions 🌱
-
-## 📝 License
-MIT License
-
-This project is free to use, modify, and share.
-See the [LICENSE](https://github.com/codewat/July4_Assignment_3/wiki/LICENSE) file for more details.
+Thank you for helping improve AI Visionary!
