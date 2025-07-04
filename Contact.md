@@ -1,71 +1,32 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Contact | GreenThumb</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <div class="container">
-    <h1>🌱 Contact GreenThumb</h1>
-    <p>Have a question, idea, or just want to say hi? Drop us a message below!</p>
+# 🌿 Contact GreenThumb
 
-    <form action="mailto:your.email@example.com" method="POST" enctype="text/plain" class="contact-form">
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" placeholder="Your name" required />
+Have questions, feedback, or want to contribute? We'd love to hear from you!
 
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" placeholder="you@example.com" required />
+---
 
-      <label for="message">Message</label>
-      <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+## How to Reach Us
 
-      <button type="submit">Send 🌼</button>
-    </form>
+- **Email:** [codewat@example.com](mailto:your.email@example.com)  
+- **GitHub Issues:** [Open an issue](https://github.com/codewat/greenthumb/issues) to report bugs or suggest features  
+- **Discussions:** Join the conversation in [GitHub Discussions](https://github.com/codewat/greenthumb/discussions)  
 
-    <p class="back-link">
-      <a href="index.html">← Back to Home</a>
-    </p>
-  </div>
-</body>
-</html>
-🎨 (Optional) style.css Add-on for Contact Form
-If you already have a style.css, just add this to it:
+---
 
-css
-Copy
-Edit
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  max-width: 500px;
-  margin-top: 2rem;
-}
+## Contact Form
 
-.contact-form input,
-.contact-form textarea {
-  padding: 0.75rem;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 1rem;
-}
+Unfortunately, GitHub Wikis do not support forms or scripts.  
+Please use the email or GitHub links above to get in touch!
 
-.contact-form button {
-  background-color: #38a169;
-  color: white;
-  border: none;
-  padding: 0.75rem;
-  font-size: 1rem;
-  border-radius: 8px;
-  cursor: pointer;
-}
+---
 
-.contact-form button:hover {
-  background-color: #2f855a;
-}
+## Stay Connected
 
-.back-link {
-  margin-top: 2rem;
-}
+Follow us on social media for updates and tips:
+
+- [Twitter](https://twitter.com/codewat)  
+- [Instagram](https://instagram.com/codewat)  
+- [Facebook](https://facebook.com/codewat)  
+
+---
+
+> Thank you for supporting **GreenThumb**! 🌱
