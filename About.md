@@ -1,35 +1,27 @@
-## 📚 Table of Contents
+# 📖 About AI Visionary
 
-- [📦 Installation](#-installation)
-- [🚀 Usage](#-usage)
-- [🤝 Contributing](#-contributing)
-- [🙌 Credits](#-credits)
-- [📝 License](#-license)
+**AI Visionary** aims to provide an accessible yet powerful toolkit for computer vision tasks using open-source AI models.
 
----
+### Features
 
-## 📦 Installation
+- Image classification with deep learning  
+- Real-time object detection using YOLOv5  
+- Video stream analysis support  
+- Model training and fine-tuning  
+- Data augmentation utilities  
 
-> NoteNest runs entirely in the browser; no backend setup is needed for the demo build.
+### Technologies Used
 
-1. **Clone the repo**  
-   ```bash
-   git clone https://github.com/your‑username/notenest.git
-   cd notenest
-Open index.html in any modern browser.
+- Python  
+- TensorFlow & Keras  
+- PyTorch  
+- OpenCV  
+- Flask  
 
-🖼️ Install Demo
+### Known Bugs
 
-🚀 Usage
-Type Markdown in the left pane—your formatted preview appears on the right.
-
-Share the page URL with collaborators; edits sync instantly via WebRTC.
-
-Click Export to download your note as .md or .pdf.
-
-bash
-Copy
-Edit
-# Development server (optional live‑reload)
-npm install
-npm run dev
+- Accuracy drops in low-light conditions  
+- Video lag on high-res streams  
+- Memory leaks during large dataset training  
+- UI does not auto-refresh after updates  
+- Windows 7 installation issues  
