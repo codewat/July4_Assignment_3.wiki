@@ -1,4 +1,6 @@
-## Home {Home}
-## About
-## Kickflip
-## Contact
+# 📂 Navigation
+
+- 🏠 [Home](Home)
+- ℹ️ [About](About)
+- 🛹 [Kickflip](Kickflip)
+- 📬 [Contact](Contact)
