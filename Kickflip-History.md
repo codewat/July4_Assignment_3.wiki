@@ -66,5 +66,5 @@ Rodney Mullen first landed the kickflip in **1983**, and early footage appeared 
 ## 🛠️ Sources and Links
 
 - [Rodney Mullen on Wikipedia](https://en.wikipedia.org/wiki/Rodney_Mullen)  
-- [History of the Kickflip – YouTube](https://www.youtube.com/watch?v=Zq24GImWbh8)  
+- [History of the Kickflip – YouTube](https://youtu.be/DYy44m3FWAY?si=jzti9zPZyb2HdUCZ)  
 - [Skateboarding Timeline – Skateboarding Hall of Fame](https://skateboardinghalloffame.org/)
