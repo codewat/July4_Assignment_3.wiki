@@ -37,7 +37,7 @@
 
 ## 🎬 Video Tutorial
 
-[![Watch on YouTube](https://img.youtube.com/vi/Cz1sBzI1Gtg/0.jpg)](https://www.youtube.com/watch?v=Cz1sBzI1Gtg)
+[![Watch on YouTube](https://youtu.be/jxTGfQT6-lU?si=FxzEv9kUCODBvrHz)
 
 ---
 
