@@ -1,1 +1,41 @@
-# This is how you do it!
+🔢 Steps to Kickflip
+Stance
+
+Front foot: Slightly angled across the board, just behind the front bolts.
+
+Back foot: On the tail, like an ollie.
+
+Pop and Slide
+
+Pop the tail with your back foot.
+
+Slide your front foot up and out — flicking off the corner of the nose.
+
+Flip
+
+The board should start spinning underneath you.
+
+Keep your shoulders square and eyes on the board.
+
+Catch & Land
+
+As the board completes the flip, use your front foot to stop it mid-air.
+
+Land with both feet over the bolts. Bend your knees to absorb impact.
+
+🧩 Tips
+Practice flicking your front foot off the corner, not straight up.
+
+Try on grass or carpet to get used to the motion.
+
+Record yourself to analyze your foot placement and flick.
+
+🔁 Common Mistakes
+❌ Board flips too fast/too slow → Adjust your flick.
+
+❌ Landing one foot → Commit fully and stay centered.
+
+❌ No flip → You’re probably not flicking outward enough.
+
+🎬 Video Tutorial
+You can embed or link to a video like this:
