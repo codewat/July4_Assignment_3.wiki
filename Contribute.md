@@ -1,4 +1,4 @@
-🤝 Contributing
+# 🤝 Contributing
 All contributions are welcome!
 
 To contribute:
@@ -23,7 +23,7 @@ Open a Pull Request
 
 📌 Please follow the code style and leave comments when needed!
 
-🙌 Credits
+## 🙌 Credits
 This project wouldn’t be possible without:
 
 [@your-username](https://github.com/your-username) — Project Creator
@@ -36,7 +36,7 @@ Unsplash API — Plant images
 
 Special thanks to all plant lovers who tested early versions 🌱
 
-📝 License
+## 📝 License
 MIT License
 
 This project is free to use, modify, and share.
