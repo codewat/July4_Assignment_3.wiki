@@ -1,4 +1,4 @@
-Home
-About
-Kickflip
-Contact
+## Home
+## About
+## Kickflip
+## Contact
